@@ -16,17 +16,21 @@
             <!-- 種別・行先 -->
             <svg id="arrow" class="arrow"></svg>
 
-            <div id="type-box" class="type-box">
-                <p id="type-jp" class="type jp kana letter-4">各駅停車</p>
+            <div id="type-box" class="type box">
+                <p id="type-jp" class="type jp kana">快速</p>
                 <p id="type-en" class="type en">Local</p>
             </div>
             
-            <p id="destination-jp" class="destination name jp kana letter-7-in-5">八王子みなみ野</p>
-            <p id="destination-en" class="destination name en letter-7-in-5">Hachioji-Minamino</p>
-            
-            <p id="destination-pre-jp" class="destination pre jp kana">ゆき</p>
-            <p id="destination-pre-en" class="destination pre en">for</p>
-            
+            <div id="destination-box-jp" class="destination box jp kana">
+                <p id="destination-jp" class="destination name jp kana">東京</p>
+                <p id="destination-pre-jp" class="destination pre jp kana">ゆき</p>
+            </div>
+
+            <div id="destination-box-en" class="destination box en">
+                <p id="destination-pre-en" class="destination pre en">for</p>
+                <p id="destination-en" class="destination name en">Tokyo</p>
+            </div>
+
             <!-- 次駅ナンバリング -->
             <div id="numbering-box" class="with-sta-code">
                 <p id="sta-code" class="numbering">MKG</p>
@@ -40,10 +44,10 @@
             <p id="sta-pre-jp" class="sta pre kana jp">次は</p>
             <p id="sta-pre-en" class="sta pre en">Next</p>
             
-            <div id="sta-field">
-                <p id="sta-name-jp" class="sta name jp letter-6">葛西臨海公園</p>
-                <p id="sta-name-en" class="sta name en letter-6">Kasai-Rinkai-Park</p>
-                <p id="sta-name-kana" class="sta name kana letter-6">かさいりんかいこうえん</p>
+            <div id="sta-field" class="sta box">
+                <p id="sta-name-jp" class="sta name jp">葛西</p>
+                <p id="sta-name-en" class="sta name en">Kasai</p>
+                <p id="sta-name-kana" class="sta name kana">かさい</p>
             </div>
 
             <p id="carNo"></p>
