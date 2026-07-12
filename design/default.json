@@ -1,0 +1,18 @@
+{
+  "mainPath": "main/pattern1.html",
+  "infoList": {
+    "running": [
+      { "path": "info/wide_route_map.html", "sec": 5 },
+      { "path": "info/detailed_route_map.html", "sec": 5 }
+    ],
+    "arriving": [
+      { "path": "info/home_guide.html", "sec": 5 }
+    ],
+    "stopping": [
+      { "path": "info/home_guide.html", "sec": 8 }
+    ],
+    "departing": [
+      { "path": "info/wide_route_map.html", "sec": 5 }
+    ]
+  }
+}

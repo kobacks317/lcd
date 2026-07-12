@@ -287,11 +287,16 @@
         // 連番自動生成用カウンター
         let counters = { sys: 1, typ: 1, sta: 1, rte: 1, trf: 1 };
 
-        window.onload = () => {
-            setupInitialPresets();
+        window.onload = async () => {
+            await loadDefaultData();
             renderAllEditors();
             buildDesignEditor();
         };
+
+        function renderAllEditors() {
+            renderRouteTable();
+            updateOperationSelectors();
+        }
 
         function switchTab(tabId) {
             document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
@@ -860,7 +865,54 @@
             a.click();
         }
 
-        // --- 初期実証用ダミーデータプリセット ---
+        // --- サーバ上のデフォルトデータJSONを読み込み、初期値として反映 ---
+        const DEFAULT_DATA_PATHS = {
+            train: 'train/default.json',
+            transfer: 'transfer/default.json',
+            design: 'design/default.json'
+        };
+
+        async function fetchJson(path) {
+            const response = await fetch(path);
+            if (!response.ok) {
+                throw new Error(`Failed to fetch ${path}: ${response.status}`);
+            }
+            return response.json();
+        }
+
+        async function loadDefaultData() {
+            try {
+                const [trainData, transferData, designData] = await Promise.all([
+                    fetchJson(DEFAULT_DATA_PATHS.train),
+                    fetchJson(DEFAULT_DATA_PATHS.transfer),
+                    fetchJson(DEFAULT_DATA_PATHS.design)
+                ]);
+
+                globalTrainData = trainData;
+                globalTransferData = transferData;
+                globalDesignData = designData;
+
+                globalRoutes = {};
+                for (const sys of globalTrainData.systems || []) {
+                    for (const rt of sys.routes || []) {
+                        if (!globalRoutes[rt.jsonPath]) {
+                            globalRoutes[rt.jsonPath] = await fetchJson(rt.jsonPath);
+                        }
+                    }
+                }
+            } catch (error) {
+                console.warn('デフォルトデータの読み込みに失敗しました。組み込みのサンプルデータを使用します。', error);
+                setupInitialPresets();
+                return;
+            }
+
+            renderTrainSystems();
+            renderTrainTypes();
+            renderTransferEditor();
+            updateRouteFileSelector();
+        }
+
+        // --- 初期実証用ダミーデータプリセット（デフォルトデータ読み込み失敗時のフォールバック） ---
         function setupInitialPresets() {
             globalTrainData = {
                 designPath: "design/standard.json",

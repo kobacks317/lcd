@@ -1,0 +1,9 @@
+{
+  "lines": [
+    { "id": "trf001", "nameJa": "京浜東北線", "nameKana": "けいひんとうほくせん", "nameEn": "Keihin-Tohoku Line", "nameZh": "京滨东北线", "nameKo": "케이힌 도호쿠선", "icon": "keihin.png" },
+    { "id": "trf002", "nameJa": "武蔵野線", "nameKana": "むさしのせん", "nameEn": "Musashino Line", "nameZh": "武蔵野线", "nameKo": "무사시노선", "icon": "musashino.png" },
+    { "id": "trf003", "nameJa": "埼京線", "nameKana": "さいきょうせん", "nameEn": "Saikyo Line", "nameZh": "埼京线", "nameKo": "사이쿄선", "icon": "saikyo.png" },
+    { "id": "trf004", "nameJa": "丸ノ内線", "nameKana": "まるのうちせん", "nameEn": "Marunouchi Line", "nameZh": "丸之内线", "nameKo": "마루노우치선", "icon": "marunouchi.png" },
+    { "id": "trf005", "nameJa": "東西線", "nameKana": "とうざいせん", "nameEn": "Tozai Line", "nameZh": "东西线", "nameKo": "도자이선", "icon": "tozai.png" }
+  ]
+}
