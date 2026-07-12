@@ -1,0 +1,9 @@
+{
+  "stations": [
+    { "id": "sta001", "nameJa": "大宮", "nameKana": "おおみや", "nameEn": "Omiya", "nameZh": "大宫", "nameKo": "오미야", "number": "JU-07", "typeTimes": { "typ001": 0, "typ002": 0 }, "transfers": ["trf001"], "homeGuides": [] },
+    { "id": "sta002", "nameJa": "さいたま新都心", "nameKana": "さいたましんとしん", "nameEn": "Saitama-Shintoshin", "nameZh": "埼玉新都心", "nameKo": "사이타마신도심", "number": "JU-06", "typeTimes": { "typ001": 4, "typ002": null }, "transfers": [], "homeGuides": [] },
+    { "id": "sta003", "nameJa": "浦和", "nameKana": "うらわ", "nameEn": "Urawa", "nameZh": "浦和", "nameKo": "우라와", "number": "JU-05", "typeTimes": { "typ001": 8, "typ002": 6 }, "transfers": ["trf002"], "homeGuides": [] },
+    { "id": "sta004", "nameJa": "赤羽", "nameKana": "あかばね", "nameEn": "Akabane", "nameZh": "赤羽", "nameKo": "아카바네", "number": "JU-04", "typeTimes": { "typ001": 13, "typ002": 10 }, "transfers": ["trf001", "trf003"], "homeGuides": [] },
+    { "id": "sta005", "nameJa": "東京", "nameKana": "とうきょう", "nameEn": "Tokyo", "nameZh": "东京", "nameKo": "도쿄", "number": "JU-01", "typeTimes": { "typ001": 20, "typ002": 16 }, "transfers": ["trf004", "trf005"], "homeGuides": [ { "trackId": "9", "length": "15両", "stopPosition": "中央", "elements": [] } ] }
+  ]
+}

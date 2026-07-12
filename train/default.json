@@ -1,0 +1,20 @@
+{
+  "designPath": "design/default.json",
+  "systems": [
+    {
+      "id": "sys001",
+      "nameJa": "東海道線・上野東京ライン",
+      "nameKana": "とうかいどうせん",
+      "nameEn": "Tokaido-Line",
+      "nameZh": "东海道线",
+      "nameKo": "도카이도선",
+      "routes": [
+        { "nameJa": "宇都宮線", "jsonPath": "route/line1.json", "color": "#ff7e00", "textColor": "white" }
+      ]
+    }
+  ],
+  "types": [
+    { "id": "typ001", "nameJa": "普通", "nameKana": "ふつう", "nameEn": "Local", "nameZh": "普通", "nameKo": "보통", "bg": "#222222", "fg": "#ffffff", "stroke": "#ffffff" },
+    { "id": "typ002", "nameJa": "快速", "nameKana": "かいそく", "nameEn": "Rapid", "nameZh": "快速", "nameKo": "쾌속", "bg": "#d9381e", "fg": "#ffffff", "stroke": "#000000" }
+  ]
+}
